@@ -1,0 +1,59 @@
+dataset,variable,expected_unit,rows,non_null_count,missing_count,non_null_percent,min,max
+pm25_hourly,location_id,OpenAQ location id,54971,54971,0,100.0,815.0,2178.0
+pm25_hourly,location,name,54971,54971,0,100.0,,
+pm25_hourly,datetime,UTC timestamp,54971,54971,0,100.0,,
+pm25_hourly,lat,degrees north,54971,54971,0,100.0,35.0186,35.1441
+pm25_hourly,lon,degrees east,54971,54971,0,100.0,-106.651901,-106.584702
+pm25_hourly,pm25,µg/m³,54971,54971,0,100.0,0.0,300.8
+pm25_hourly,pm25_units,unit label,54971,54971,0,100.0,,
+weather_historical,station_id,identifier,36953,36953,0,100.0,,
+weather_historical,station_name,name,36953,36953,0,100.0,,
+weather_historical,datetime_utc,UTC timestamp,36953,36953,0,100.0,,
+weather_historical,temperature_c,degC,36953,36950,3,99.9919,-12.2,38.9
+weather_historical,dew_point_c,degC,36953,36950,3,99.9919,-30.0,18.3
+weather_historical,station_pressure_hpa,hPa,36953,36730,223,99.3965,815.7,854.5
+weather_historical,sea_level_pressure_hpa,hPa,36953,34867,2086,94.355,989.0,1041.3
+weather_historical,altimeter_hpa,hPa,36953,28308,8645,76.6054,992.9,1037.9
+weather_historical,wind_speed_ms,m/s,36953,36915,38,99.8972,0.0,23.7
+weather_historical,wind_direction_deg,degrees,36953,30442,6511,82.3803,10.0,360.0
+weather_historical,wind_direction_status,category,36953,36953,0,100.0,,
+weather_historical,wind_measurement_code,GHCNh Table 2 code,36953,36916,37,99.8999,,
+merged_hourly,location_id,OpenAQ location id,54971,54971,0,100.0,815.0,2178.0
+merged_hourly,location,name,54971,54971,0,100.0,,
+merged_hourly,datetime,UTC timestamp,54971,54971,0,100.0,,
+merged_hourly,lat,degrees north,54971,54971,0,100.0,35.0186,35.1441
+merged_hourly,lon,degrees east,54971,54971,0,100.0,-106.651901,-106.584702
+merged_hourly,pm25,µg/m³,54971,54971,0,100.0,0.0,300.8
+merged_hourly,pm25_units,unit label,54971,54971,0,100.0,,
+merged_hourly,weather_datetime_utc,UTC timestamp,54971,54950,21,99.9618,,
+merged_hourly,weather_offset_minutes,minutes,54971,54950,21,99.9618,-7.0,8.0
+merged_hourly,temperature_c,degC,54971,54947,24,99.9563,-10.0,38.9
+merged_hourly,dew_point_c,degC,54971,54947,24,99.9563,-30.0,18.3
+merged_hourly,station_pressure_hpa,hPa,54971,54566,405,99.2632,815.7,854.5
+merged_hourly,sea_level_pressure_hpa,hPa,54971,54466,505,99.0813,989.0,1039.0
+merged_hourly,altimeter_hpa,hPa,54971,36995,17976,67.2991,992.9,1037.9
+merged_hourly,wind_speed_ms,m/s,54971,54911,60,99.8909,0.0,21.1
+merged_hourly,wind_direction_deg,degrees,54971,44965,10006,81.7977,10.0,360.0
+merged_hourly,wind_direction_status,category,54971,54950,21,99.9618,,
+merged_hourly,wind_measurement_code,GHCNh Table 2 code,54971,54912,59,99.8927,,
+daily_features,location_id,OpenAQ location id,2488,2488,0,100.0,815.0,2178.0
+daily_features,location,name,2488,2488,0,100.0,,
+daily_features,date,America/Denver local calendar date,2488,2488,0,100.0,,
+daily_features,pm25_mean,µg/m³,2488,2488,0,100.0,0.0,49.18333333333333
+daily_features,pm25_max,µg/m³,2488,2488,0,100.0,0.0,300.8
+daily_features,pm25_min,µg/m³,2488,2488,0,100.0,0.0,31.6
+daily_features,pm25_std,µg/m³,2488,2402,86,96.5434,0.0,83.85256557567689
+daily_features,pm25_readings,count,2488,2488,0,100.0,1.0,25.0
+daily_features,pm25_coverage_fraction,fraction of local hours with a reading (0-1),2488,2488,0,100.0,0.041666666666666664,1.0
+daily_features,temperature_mean,degC,2488,2485,3,99.8794,-8.3,36.0
+daily_features,temperature_readings,count,2488,2488,0,100.0,0.0,25.0
+daily_features,dew_point_mean,degC,2488,2485,3,99.8794,-20.071428571428573,15.637500000000001
+daily_features,dew_point_readings,count,2488,2488,0,100.0,0.0,25.0
+daily_features,station_pressure_mean,hPa,2488,2485,3,99.8794,821.7166666666667,851.9499999999999
+daily_features,station_pressure_readings,count,2488,2488,0,100.0,0.0,25.0
+daily_features,sea_level_pressure_mean,hPa,2488,2485,3,99.8794,995.7521739130434,1035.6541666666667
+daily_features,sea_level_pressure_readings,count,2488,2488,0,100.0,0.0,25.0
+daily_features,wind_speed_mean,m/s,2488,2485,3,99.8794,0.0,15.65
+daily_features,wind_speed_readings,count,2488,2488,0,100.0,0.0,25.0
+daily_features,wind_direction_mean_deg,degrees (circular mean),2488,2476,12,99.5177,0.0,359.84926057122345
+daily_features,wind_direction_readings,count,2488,2488,0,100.0,0.0,24.0

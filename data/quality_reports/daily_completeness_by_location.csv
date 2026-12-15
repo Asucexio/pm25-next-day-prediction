@@ -1,0 +1,4 @@
+location_id,location,daily_records,first_date,last_date,expected_days_in_span,missing_dates_in_span,total_pm25_readings,full_pm25_coverage_days,days_coverage_ge_75,days_coverage_lt_50,mean_pm25_coverage_fraction,median_pm25_coverage_fraction,days_with_any_weather_variable_missing,days_with_zero_wind_direction
+815,South Valley,814,2022-01-01,2025-01-01,1097,283,18082,547,749,46,0.9255,1.0,4,4
+827,Jefferson,855,2022-01-01,2025-01-01,1097,242,18673,528,769,57,0.9099,1.0,4,4
+2178,Del Norte,819,2022-01-01,2025-01-01,1097,278,18216,560,751,41,0.9266,1.0,4,4

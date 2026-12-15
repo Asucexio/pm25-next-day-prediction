@@ -1,0 +1,130 @@
+{
+  "weather_station_id": "USW00023050",
+  "weather_station_name": "Albuquerque International Airport",
+  "weather_station_role": "Shared nearby weather proxy for all three OpenAQ air-quality locations (Albuquerque International Airport, USW00023050).",
+  "method": {
+    "join": "pandas.merge_asof",
+    "direction": "nearest",
+    "tolerance": "0 days 00:30:00",
+    "tolerance_minutes": 30.0,
+    "interpolation": "none (no weather values are invented or interpolated)",
+    "key_timezone": "UTC"
+  },
+  "pm25_input_records": 54971,
+  "weather_input_records": 36953,
+  "merged_records": 54971,
+  "matched_records": 54950,
+  "unmatched_records": 21,
+  "unmatched_percent": 0.038,
+  "unmatched_by_location": {
+    "South Valley": 7,
+    "Jefferson": 7,
+    "Del Norte": 7
+  },
+  "offset_minutes": {
+    "signed_positive_means_weather_earlier": true,
+    "min": -7.0,
+    "max": 8.0,
+    "mean": 5.310555050045496,
+    "median": 8.0,
+    "abs_p50": 8.0,
+    "abs_p90": 8.0,
+    "abs_p95": 8.0,
+    "abs_p99": 8.0,
+    "abs_max": 8.0,
+    "exact_zero_minutes": 18002,
+    "buckets_abs_minutes": {
+      "0_min_exact": 18002,
+      "gt_0_le_5_min": 335,
+      "gt_5_le_15_min": 36613,
+      "gt_15_le_30_min": 0,
+      "gt_30_min": 0
+    }
+  },
+  "per_location": [
+    {
+      "location_id": 815,
+      "location": "South Valley",
+      "pm25_records": 18082,
+      "matched_records": 18075,
+      "unmatched_records": 7,
+      "unmatched_percent": 0.039,
+      "first_datetime_utc": "2022-01-01T08:00:00+00:00",
+      "last_datetime_utc": "2025-01-01T07:00:00+00:00"
+    },
+    {
+      "location_id": 827,
+      "location": "Jefferson",
+      "pm25_records": 18673,
+      "matched_records": 18666,
+      "unmatched_records": 7,
+      "unmatched_percent": 0.037,
+      "first_datetime_utc": "2022-01-01T08:00:00+00:00",
+      "last_datetime_utc": "2025-01-01T07:00:00+00:00"
+    },
+    {
+      "location_id": 2178,
+      "location": "Del Norte",
+      "pm25_records": 18216,
+      "matched_records": 18209,
+      "unmatched_records": 7,
+      "unmatched_percent": 0.038,
+      "first_datetime_utc": "2022-01-01T08:00:00+00:00",
+      "last_datetime_utc": "2025-01-01T07:00:00+00:00"
+    }
+  ],
+  "weather_missing_values": {
+    "temperature_c": {
+      "missing_count": 24,
+      "missing_percent_all_rows": 0.044,
+      "missing_among_matched_count": 3,
+      "missing_among_matched_percent": 0.005
+    },
+    "dew_point_c": {
+      "missing_count": 24,
+      "missing_percent_all_rows": 0.044,
+      "missing_among_matched_count": 3,
+      "missing_among_matched_percent": 0.005
+    },
+    "station_pressure_hpa": {
+      "missing_count": 405,
+      "missing_percent_all_rows": 0.737,
+      "missing_among_matched_count": 384,
+      "missing_among_matched_percent": 0.699
+    },
+    "sea_level_pressure_hpa": {
+      "missing_count": 505,
+      "missing_percent_all_rows": 0.919,
+      "missing_among_matched_count": 484,
+      "missing_among_matched_percent": 0.881
+    },
+    "altimeter_hpa": {
+      "missing_count": 17976,
+      "missing_percent_all_rows": 32.701,
+      "missing_among_matched_count": 17955,
+      "missing_among_matched_percent": 32.675
+    },
+    "wind_speed_ms": {
+      "missing_count": 60,
+      "missing_percent_all_rows": 0.109,
+      "missing_among_matched_count": 39,
+      "missing_among_matched_percent": 0.071
+    },
+    "wind_direction_deg": {
+      "missing_count": 10006,
+      "missing_percent_all_rows": 18.202,
+      "missing_among_matched_count": 9985,
+      "missing_among_matched_percent": 18.171
+    }
+  },
+  "wind_direction_status_among_matched": {
+    "valid": 44965,
+    "calm": 7302,
+    "variable": 1774,
+    "missing": 909
+  },
+  "first_datetime_utc": "2022-01-01T08:00:00+00:00",
+  "last_datetime_utc": "2025-01-01T07:00:00+00:00",
+  "pm25_duplicates_removed": 0,
+  "weather_duplicates_removed": 0
+}

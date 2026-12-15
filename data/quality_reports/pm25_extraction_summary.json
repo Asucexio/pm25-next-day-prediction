@@ -1,0 +1,88 @@
+{
+  "source_directory": "C:\\Users\\hp\\Documents\\PM25-Prediction\\data\\raw\\openaq",
+  "totals": {
+    "files_found": 2587,
+    "files_read": 2587,
+    "files_failed": 0,
+    "raw_rows_read": 299273,
+    "non_target_location_rows": 0,
+    "non_pm25_rows": 244302,
+    "invalid_timestamp_rows": 0,
+    "invalid_or_missing_value_rows": 0,
+    "negative_value_rows": 0,
+    "unexpected_unit_rows": 0,
+    "duplicate_location_timestamp_rows": 0
+  },
+  "files_found": 2587,
+  "files_read": 2587,
+  "files_failed": 0,
+  "raw_rows_read": 299273,
+  "non_target_location_rows": 0,
+  "non_pm25_rows": 244302,
+  "invalid_timestamp_rows": 0,
+  "invalid_or_missing_value_rows": 0,
+  "negative_value_rows": 0,
+  "unexpected_unit_rows": 0,
+  "duplicate_location_timestamp_rows": 0,
+  "units_seen_raw": {
+    "µg/m³": 54971
+  },
+  "parameters_seen_raw": {
+    "pm10": 58491,
+    "pm25": 54971,
+    "no2": 37642,
+    "co": 35252,
+    "so2": 19025,
+    "o3": 39704,
+    "no": 27094,
+    "nox": 27094
+  },
+  "valid_records": 54971,
+  "unique_locations": 3,
+  "location_ids": [
+    815,
+    827,
+    2178
+  ],
+  "first_datetime_utc": "2022-01-01T08:00:00+00:00",
+  "last_datetime_utc": "2025-01-01T07:00:00+00:00",
+  "records_by_location": {
+    "Del Norte": 18216,
+    "Jefferson": 18673,
+    "South Valley": 18082
+  },
+  "records_by_local_year": {
+    "2022": 11316,
+    "2023": 19030,
+    "2024": 24622,
+    "2025": 3
+  },
+  "per_location_statistics": [
+    {
+      "location_id": 815,
+      "location": "South Valley",
+      "records": 18082,
+      "pm25_min": 0.0,
+      "pm25_mean": 8.152350403716403,
+      "pm25_max": 300.8
+    },
+    {
+      "location_id": 827,
+      "location": "Jefferson",
+      "records": 18673,
+      "pm25_min": 0.0,
+      "pm25_mean": 7.0600546243238895,
+      "pm25_max": 111.9
+    },
+    {
+      "location_id": 2178,
+      "location": "Del Norte",
+      "records": 18216,
+      "pm25_min": 0.0,
+      "pm25_mean": 5.356291172595521,
+      "pm25_max": 101.2
+    }
+  ],
+  "errors": [],
+  "extraction_note": "OpenAQ PM2.5 observations are hourly-ish sensor records; coverage is sparse in places and is reported per location/year in the validation report."
+}

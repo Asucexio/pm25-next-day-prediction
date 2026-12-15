@@ -1,0 +1,46 @@
+[PASS] Record count: 24 records found
+[PASS] Duplicate timestamps: 0 duplicates found
+[PASS] Missing values - location_id: 0 missing values
+[PASS] Missing values - location: 0 missing values
+[PASS] Missing values - datetime: 0 missing values
+[PASS] Missing values - lat: 0 missing values
+[PASS] Missing values - lon: 0 missing values
+[PASS] Missing values - pm25: 0 missing values
+[PASS] Missing values - pm25_units: 0 missing values
+[PASS] Missing values - STATION: 0 missing values
+[PASS] Missing values - NAME: 0 missing values
+[PASS] Missing values - REPORT_TYPE: 0 missing values
+[PASS] Missing values - temperature_c: 0 missing values
+[PASS] Missing values - dew_point_c: 0 missing values
+[PASS] Missing values - pressure_hpa: 0 missing values
+[WARNING] Missing values - wind_direction_deg: 4 missing values
+[PASS] Missing values - wind_speed_ms: 0 missing values
+[PASS] Negative PM2.5 values: 0 negative values
+[PASS] PM2.5 units: Expected µg/m³
+[PASS] Timestamp ordering: Timestamps are in chronological order
+
+PM2.5 statistics:
+count    24.000000
+mean      4.683333
+std       0.696367
+min       3.800000
+25%       4.300000
+50%       4.600000
+75%       4.925000
+max       6.600000
+
+Weather statistics:
+       temperature_c  dew_point_c  pressure_hpa  wind_speed_ms
+count      24.000000    24.000000     24.000000      24.000000
+mean       18.841667    -8.433333   1006.858333       3.583333
+std         5.439862     2.091737      1.846010       1.868426
+min        11.100000   -11.100000   1004.100000       0.000000
+25%        13.750000   -10.150000   1005.450000       2.600000
+50%        19.450000    -8.600000   1006.950000       3.600000
+75%        24.025000    -6.700000   1008.250000       4.100000
+max        26.100000    -4.400000   1009.800000       7.700000
+
+Dataset information:
+First timestamp: 2024-05-03 06:00:00+00:00
+Last timestamp: 2024-05-04 05:00:00+00:00
+Total columns: 15

@@ -1,0 +1,190 @@
+{
+  "overall_status": "WARN",
+  "checks": [
+    {
+      "check": "PM2.5 duplicate (location_id, datetime) records",
+      "status": "PASS",
+      "details": "0 duplicates in 54,971 PM2.5 records"
+    },
+    {
+      "check": "Weather duplicate timestamps",
+      "status": "PASS",
+      "details": "0 duplicate timestamps in 36,953 weather observations"
+    },
+    {
+      "check": "Merged duplicate (location_id, datetime) records",
+      "status": "PASS",
+      "details": "0 duplicates in 54,971 merged rows"
+    },
+    {
+      "check": "Daily duplicate (location_id, date) records",
+      "status": "PASS",
+      "details": "0 duplicates in 2,488 daily rows"
+    },
+    {
+      "check": "Invalid timestamps / dates",
+      "status": "PASS",
+      "details": "pm25=0, weather=0, merged_datetime=0, merged_weather_key_offset_mismatch=0, daily_date=0"
+    },
+    {
+      "check": "Negative PM2.5 measurements",
+      "status": "PASS",
+      "details": "minimum=0.000 ug/m3; negatives={'pm25_hourly': 0, 'merged_hourly': 0, 'daily_min': 0}"
+    },
+    {
+      "check": "Unexpected PM2.5 units",
+      "status": "PASS",
+      "details": "units in PM2.5 dataset: ['µg/m³']; expected ['µg/m³']"
+    },
+    {
+      "check": "Invalid wind directions (999 or outside 0-360)",
+      "status": "PASS",
+      "details": "weather_out_of_range=0, merged_out_of_range=0, status_consistent=True, status_counts={'valid': 30442, 'calm': 4728, 'variable': 1327, 'missing': 456}"
+    },
+    {
+      "check": "Invalid weather values (outside physical range)",
+      "status": "PASS",
+      "details": "out_of_range={'temperature_c': 0, 'dew_point_c': 0, 'station_pressure_hpa': 0, 'sea_level_pressure_hpa': 0, 'altimeter_hpa': 0, 'wind_speed_ms': 0, 'wind_direction_deg': 0}"
+    },
+    {
+      "check": "Dew point exceeds air temperature (> 0.5 C)",
+      "status": "PASS",
+      "details": "0 rows among 36,950 with both values"
+    },
+    {
+      "check": "Unmatched PM2.5/weather observations",
+      "status": "PASS",
+      "details": "21 of 54,971 rows (0.038%) have no weather observation within tolerance; see unmatched_pm25_observations.csv"
+    },
+    {
+      "check": "Matching tolerance respected",
+      "status": "PASS",
+      "details": "tolerance=0 days 00:30:00, max absolute offset=8.0 minutes, offset>0 means weather earlier"
+    },
+    {
+      "check": "Missing local dates inside each location's observation span",
+      "status": "WARN",
+      "details": "2,409 missing location-dates across hourly/daily tables; PM2.5 coverage is sparse in places and must not be described as complete hourly coverage"
+    },
+    {
+      "check": "PM2.5 observation coverage by location",
+      "status": "WARN",
+      "details": "South Valley: 18,082 records, 68.7% of local hour slots, 814/1097 days with data; Jefferson: 18,673 records, 70.9% of local hour slots, 855/1097 days with data; Del Norte: 18,216 records, 69.2% of local hour slots, 819/1097 days with data"
+    },
+    {
+      "check": "Daily aggregation completeness consistency",
+      "status": "PASS",
+      "details": "daily_rows=2488 vs unique(location, local_date) groups=2488; sum(pm25_readings)=54971 vs merged rows=54971; empty_groups=0; min<=mean<=max violations=0; weather_readings>pm25_readings rows=0; coverage out of [0,1]=0"
+    },
+    {
+      "check": "Daily PM2.5 temporal completeness",
+      "status": "WARN",
+      "details": "1,635 of 2,488 location-days have a reading in every local hour; 219 location-days have < 75% local-hour coverage; daily rows preserve the reading counts via pm25_readings and pm25_coverage_fraction"
+    },
+    {
+      "check": "PySpark daily output validation",
+      "status": "PASS",
+      "details": "rows=2488 vs pandas daily rows=2488; key_sets_match=True; comparison_report_exists=True"
+    },
+    {
+      "check": "CSV/Parquet verification report",
+      "status": "PASS",
+      "details": "data/quality_reports/parquet_verification.md exists"
+    },
+    {
+      "check": "PM2.5 screening flags available",
+      "status": "PASS",
+      "details": "flagged rows=54971 vs pm25 rows=54971; categories={'normal': 54535, 'high': 422, 'extreme': 14}"
+    }
+  ],
+  "datasets": {
+    "pm25_hourly": {
+      "rows": 54971,
+      "columns": 7,
+      "first": "2022-01-01T08:00:00+00:00",
+      "last": "2025-01-01T07:00:00+00:00"
+    },
+    "weather_historical": {
+      "rows": 36953,
+      "columns": 12,
+      "first": "2022-01-01T00:00:00+00:00",
+      "last": "2024-12-31T23:52:00+00:00"
+    },
+    "merged_hourly": {
+      "rows": 54971,
+      "columns": 18,
+      "first": "2022-01-01T08:00:00+00:00",
+      "last": "2025-01-01T07:00:00+00:00"
+    },
+    "daily_features": {
+      "rows": 2488,
+      "columns": 21,
+      "first": "2022-01-01",
+      "last": "2025-01-01"
+    }
+  },
+  "pm25_screening": {
+    "total": 54971,
+    "counts": {
+      "normal": 54535,
+      "high": 422,
+      "extreme": 14
+    },
+    "by_location": {
+      "Del Norte": {
+        "normal": 18189,
+        "high": 26,
+        "extreme": 1
+      },
+      "Jefferson": {
+        "normal": 18553,
+        "high": 118,
+        "extreme": 2
+      },
+      "South Valley": {
+        "normal": 17793,
+        "high": 278,
+        "extreme": 11
+      }
+    }
+  },
+  "spark": {
+    "available": true,
+    "rows": 2488,
+    "columns": [
+      "location_id",
+      "location",
+      "date",
+      "pm25_mean",
+      "pm25_max",
+      "pm25_min",
+      "pm25_std",
+      "pm25_readings",
+      "pm25_coverage_fraction",
+      "temperature_mean",
+      "temperature_readings",
+      "dew_point_mean",
+      "dew_point_readings",
+      "station_pressure_mean",
+      "station_pressure_readings",
+      "sea_level_pressure_mean",
+      "sea_level_pressure_readings",
+      "wind_speed_mean",
+      "wind_speed_readings",
+      "wind_direction_mean_deg",
+      "wind_direction_readings"
+    ]
+  },
+  "unmatched": {
+    "count": 21,
+    "percent": 0.0382,
+    "by_location": {
+      "South Valley": 7,
+      "Jefferson": 7,
+      "Del Norte": 7
+    }
+  },
+  "merge_tolerance": "0 days 00:30:00",
+  "noaa_processing_summary_available": true,
+  "pm25_extraction_summary_available": true
+}

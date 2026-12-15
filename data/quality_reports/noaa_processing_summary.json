@@ -1,0 +1,417 @@
+{
+  "station_id": "USW00023050",
+  "station_name": "ALBUQUERQUE INTL AP",
+  "files": [
+    {
+      "file": "GHCNh_USW00023050_2022.psv",
+      "year": 2022,
+      "raw_rows": 12345,
+      "invalid_timestamp_rows": 0,
+      "duplicate_timestamp_rows": 0,
+      "valid_rows": 12345,
+      "interval_summary": {
+        "observations": 12345,
+        "first_datetime_utc": "2022-01-01T00:00:00+00:00",
+        "last_datetime_utc": "2022-12-31T23:52:00+00:00",
+        "intervals_counted": 12344,
+        "top_intervals_minutes": [
+          {
+            "interval_minutes": 60.0,
+            "count": 5561
+          },
+          {
+            "interval_minutes": 8.0,
+            "count": 2913
+          },
+          {
+            "interval_minutes": 52.0,
+            "count": 2771
+          },
+          {
+            "interval_minutes": 2.0,
+            "count": 93
+          },
+          {
+            "interval_minutes": 15.0,
+            "count": 37
+          },
+          {
+            "interval_minutes": 9.0,
+            "count": 36
+          },
+          {
+            "interval_minutes": 7.0,
+            "count": 35
+          },
+          {
+            "interval_minutes": 12.0,
+            "count": 35
+          },
+          {
+            "interval_minutes": 14.0,
+            "count": 33
+          },
+          {
+            "interval_minutes": 10.0,
+            "count": 32
+          }
+        ],
+        "interval_minutes": {
+          "min": 1.0,
+          "p50": 52.0,
+          "p90": 60.0,
+          "p95": 60.0,
+          "p99": 60.0,
+          "max": 60.0
+        },
+        "intervals_le_60min": 12344,
+        "gaps_gt_60min": 0,
+        "gaps_gt_6h": 0,
+        "gaps_gt_24h": 0
+      },
+      "days_with_observations": 365,
+      "days_in_year": 365,
+      "day_coverage_percent": 100.0,
+      "distinct_hours_with_observations": 8760,
+      "year_hours": 8760,
+      "hour_coverage_percent": 100.0,
+      "observations_per_day": {
+        "mean": 33.821917808219176,
+        "median": 32.0,
+        "min": 30,
+        "max": 60
+      }
+    },
+    {
+      "file": "GHCNh_USW00023050_2023.psv",
+      "year": 2023,
+      "raw_rows": 12300,
+      "invalid_timestamp_rows": 0,
+      "duplicate_timestamp_rows": 0,
+      "valid_rows": 12300,
+      "interval_summary": {
+        "observations": 12300,
+        "first_datetime_utc": "2023-01-01T00:00:00+00:00",
+        "last_datetime_utc": "2023-12-31T23:52:00+00:00",
+        "intervals_counted": 12299,
+        "top_intervals_minutes": [
+          {
+            "interval_minutes": 60.0,
+            "count": 5612
+          },
+          {
+            "interval_minutes": 8.0,
+            "count": 2888
+          },
+          {
+            "interval_minutes": 52.0,
+            "count": 2742
+          },
+          {
+            "interval_minutes": 2.0,
+            "count": 95
+          },
+          {
+            "interval_minutes": 7.0,
+            "count": 67
+          },
+          {
+            "interval_minutes": 10.0,
+            "count": 36
+          },
+          {
+            "interval_minutes": 13.0,
+            "count": 35
+          },
+          {
+            "interval_minutes": 5.0,
+            "count": 31
+          },
+          {
+            "interval_minutes": 12.0,
+            "count": 28
+          },
+          {
+            "interval_minutes": 17.0,
+            "count": 28
+          }
+        ],
+        "interval_minutes": {
+          "min": 1.0,
+          "p50": 52.0,
+          "p90": 60.0,
+          "p95": 60.0,
+          "p99": 60.0,
+          "max": 65.0
+        },
+        "intervals_le_60min": 12298,
+        "gaps_gt_60min": 1,
+        "gaps_gt_6h": 0,
+        "gaps_gt_24h": 0
+      },
+      "days_with_observations": 365,
+      "days_in_year": 365,
+      "day_coverage_percent": 100.0,
+      "distinct_hours_with_observations": 8760,
+      "year_hours": 8760,
+      "hour_coverage_percent": 100.0,
+      "observations_per_day": {
+        "mean": 33.6986301369863,
+        "median": 32.0,
+        "min": 29,
+        "max": 59
+      }
+    },
+    {
+      "file": "GHCNh_USW00023050_2024.psv",
+      "year": 2024,
+      "raw_rows": 12308,
+      "invalid_timestamp_rows": 0,
+      "duplicate_timestamp_rows": 0,
+      "valid_rows": 12308,
+      "interval_summary": {
+        "observations": 12308,
+        "first_datetime_utc": "2024-01-01T00:00:00+00:00",
+        "last_datetime_utc": "2024-12-31T23:52:00+00:00",
+        "intervals_counted": 12307,
+        "top_intervals_minutes": [
+          {
+            "interval_minutes": 60.0,
+            "count": 5622
+          },
+          {
+            "interval_minutes": 8.0,
+            "count": 2900
+          },
+          {
+            "interval_minutes": 52.0,
+            "count": 2769
+          },
+          {
+            "interval_minutes": 2.0,
+            "count": 89
+          },
+          {
+            "interval_minutes": 7.0,
+            "count": 52
+          },
+          {
+            "interval_minutes": 10.0,
+            "count": 36
+          },
+          {
+            "interval_minutes": 13.0,
+            "count": 31
+          },
+          {
+            "interval_minutes": 21.0,
+            "count": 30
+          },
+          {
+            "interval_minutes": 58.0,
+            "count": 28
+          },
+          {
+            "interval_minutes": 6.0,
+            "count": 28
+          }
+        ],
+        "interval_minutes": {
+          "min": 1.0,
+          "p50": 52.0,
+          "p90": 60.0,
+          "p95": 60.0,
+          "p99": 60.0,
+          "max": 60.0
+        },
+        "intervals_le_60min": 12307,
+        "gaps_gt_60min": 0,
+        "gaps_gt_6h": 0,
+        "gaps_gt_24h": 0
+      },
+      "days_with_observations": 366,
+      "days_in_year": 366,
+      "day_coverage_percent": 100.0,
+      "distinct_hours_with_observations": 8784,
+      "year_hours": 8784,
+      "hour_coverage_percent": 100.0,
+      "observations_per_day": {
+        "mean": 33.62841530054645,
+        "median": 32.0,
+        "min": 28,
+        "max": 71
+      }
+    }
+  ],
+  "source_files": [
+    "C:\\Users\\hp\\Documents\\PM25-Prediction\\data\\raw\\noaa\\GHCNh_USW00023050_2022.psv",
+    "C:\\Users\\hp\\Documents\\PM25-Prediction\\data\\raw\\noaa\\GHCNh_USW00023050_2023.psv",
+    "C:\\Users\\hp\\Documents\\PM25-Prediction\\data\\raw\\noaa\\GHCNh_USW00023050_2024.psv"
+  ],
+  "totals": {
+    "raw_rows": 36953,
+    "invalid_timestamp_rows_removed": 0,
+    "duplicate_timestamp_rows_removed": 0,
+    "output_rows": 36953,
+    "excluded_values_total": 6475,
+    "exclusion_rows_total": 6475,
+    "retained_unverified_values_total": 0
+  },
+  "variables": {
+    "temperature_c": {
+      "source_column": "temperature",
+      "unit": "degC",
+      "raw_nonblank_values": 36950,
+      "raw_blank_missing": 3,
+      "valid_values": 36950,
+      "excluded_values": 0,
+      "excluded_by_reason": {},
+      "retained_with_unverified_qc": 0,
+      "missing_percent_in_output": 0.008
+    },
+    "dew_point_c": {
+      "source_column": "dew_point_temperature",
+      "unit": "degC",
+      "raw_nonblank_values": 36950,
+      "raw_blank_missing": 3,
+      "valid_values": 36950,
+      "excluded_values": 0,
+      "excluded_by_reason": {},
+      "retained_with_unverified_qc": 0,
+      "missing_percent_in_output": 0.008
+    },
+    "station_pressure_hpa": {
+      "source_column": "station_level_pressure",
+      "unit": "hPa",
+      "raw_nonblank_values": 36730,
+      "raw_blank_missing": 223,
+      "valid_values": 36730,
+      "excluded_values": 0,
+      "excluded_by_reason": {},
+      "retained_with_unverified_qc": 0,
+      "missing_percent_in_output": 0.603
+    },
+    "sea_level_pressure_hpa": {
+      "source_column": "sea_level_pressure",
+      "unit": "hPa",
+      "raw_nonblank_values": 34867,
+      "raw_blank_missing": 2086,
+      "valid_values": 34867,
+      "excluded_values": 0,
+      "excluded_by_reason": {},
+      "retained_with_unverified_qc": 0,
+      "missing_percent_in_output": 5.645
+    },
+    "altimeter_hpa": {
+      "source_column": "altimeter",
+      "unit": "hPa",
+      "raw_nonblank_values": 28308,
+      "raw_blank_missing": 8645,
+      "valid_values": 28308,
+      "excluded_values": 0,
+      "excluded_by_reason": {},
+      "retained_with_unverified_qc": 0,
+      "missing_percent_in_output": 23.395
+    },
+    "wind_speed_ms": {
+      "source_column": "wind_speed",
+      "unit": "m/s",
+      "raw_nonblank_values": 36916,
+      "raw_blank_missing": 37,
+      "valid_values": 36915,
+      "excluded_values": 1,
+      "excluded_by_reason": {
+        "qc_suspect": 1
+      },
+      "retained_with_unverified_qc": 0,
+      "missing_percent_in_output": 0.103
+    },
+    "wind_direction_deg": {
+      "source_column": "wind_direction",
+      "unit": "degrees",
+      "raw_nonblank_values": 36916,
+      "raw_blank_missing": 37,
+      "valid_values": 30442,
+      "excluded_values": 6474,
+      "excluded_by_reason": {
+        "invalid_wind_direction_999_not_a_bearing": 6474
+      },
+      "retained_with_unverified_qc": 0,
+      "missing_percent_in_output": 17.62
+    }
+  },
+  "exclusions_by_reason": {
+    "invalid_wind_direction_999_not_a_bearing": 6474,
+    "qc_suspect": 1
+  },
+  "wind_direction_status": {
+    "valid": 30442,
+    "calm": 4728,
+    "variable": 1327,
+    "missing": 456
+  },
+  "consistency_checks": {
+    "dew_point_exceeds_temperature_by_more_than_0_5c": 0
+  },
+  "overall_interval_summary": {
+    "observations": 36953,
+    "first_datetime_utc": "2022-01-01T00:00:00+00:00",
+    "last_datetime_utc": "2024-12-31T23:52:00+00:00",
+    "intervals_counted": 36952,
+    "top_intervals_minutes": [
+      {
+        "interval_minutes": 60.0,
+        "count": 16795
+      },
+      {
+        "interval_minutes": 8.0,
+        "count": 8703
+      },
+      {
+        "interval_minutes": 52.0,
+        "count": 8282
+      },
+      {
+        "interval_minutes": 2.0,
+        "count": 277
+      },
+      {
+        "interval_minutes": 7.0,
+        "count": 154
+      },
+      {
+        "interval_minutes": 10.0,
+        "count": 104
+      },
+      {
+        "interval_minutes": 12.0,
+        "count": 90
+      },
+      {
+        "interval_minutes": 13.0,
+        "count": 90
+      },
+      {
+        "interval_minutes": 9.0,
+        "count": 89
+      },
+      {
+        "interval_minutes": 15.0,
+        "count": 84
+      }
+    ],
+    "interval_minutes": {
+      "min": 1.0,
+      "p50": 52.0,
+      "p90": 60.0,
+      "p95": 60.0,
+      "p99": 60.0,
+      "max": 65.0
+    },
+    "intervals_le_60min": 36951,
+    "gaps_gt_60min": 1,
+    "gaps_gt_6h": 0,
+    "gaps_gt_24h": 0
+  },
+  "coverage_note": "GHCNh observations are synoptic/hourly reports at irregular minutes (mostly 60, 8 and 52 minute spacing at this station). The dataset is NOT continuous hourly coverage."
+}
